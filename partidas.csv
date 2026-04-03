@@ -1,0 +1,761 @@
+﻿temporada,rodada,data,status,time_casa,time_visitante,gols_casa,gols_visitante,vencedor,resultado_mandante
+2023,1,2023-04-15,FINISHED,SE Palmeiras,Cuiabá EC,2,1,HOME_TEAM,vitoria
+2023,1,2023-04-15,FINISHED,América FC,Fluminense FC,0,3,AWAY_TEAM,derrota
+2023,1,2023-04-15,FINISHED,Fortaleza EC,SC Internacional,1,1,DRAW,empate
+2023,1,2023-04-15,FINISHED,CA Paranaense,Goiás EC,2,0,HOME_TEAM,vitoria
+2023,1,2023-04-15,FINISHED,RB Bragantino,EC Bahia,2,1,HOME_TEAM,vitoria
+2023,1,2023-04-15,FINISHED,Botafogo FR,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,1,2023-04-16,FINISHED,CA Mineiro,CR Vasco da Gama,1,2,AWAY_TEAM,derrota
+2023,1,2023-04-16,FINISHED,SC Corinthians Paulista,Cruzeiro EC,2,1,HOME_TEAM,vitoria
+2023,1,2023-04-16,FINISHED,CR Flamengo,Coritiba FBC,3,0,HOME_TEAM,vitoria
+2023,1,2023-04-16,FINISHED,Grêmio FBPA,Santos FC,1,0,HOME_TEAM,vitoria
+2023,2,2023-04-22,FINISHED,Fluminense FC,CA Paranaense,2,0,HOME_TEAM,vitoria
+2023,2,2023-04-22,FINISHED,Cuiabá EC,RB Bragantino,1,1,DRAW,empate
+2023,2,2023-04-22,FINISHED,São Paulo FC,América FC,3,0,HOME_TEAM,vitoria
+2023,2,2023-04-23,FINISHED,Cruzeiro EC,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2023,2,2023-04-23,FINISHED,SC Internacional,CR Flamengo,2,1,HOME_TEAM,vitoria
+2023,2,2023-04-23,FINISHED,Santos FC,CA Mineiro,0,0,DRAW,empate
+2023,2,2023-04-23,FINISHED,CR Vasco da Gama,SE Palmeiras,2,2,DRAW,empate
+2023,2,2023-04-23,FINISHED,Coritiba FBC,Fortaleza EC,0,3,AWAY_TEAM,derrota
+2023,2,2023-04-23,FINISHED,Goiás EC,SC Corinthians Paulista,3,1,HOME_TEAM,vitoria
+2023,2,2023-04-24,FINISHED,EC Bahia,Botafogo FR,1,2,AWAY_TEAM,derrota
+2023,3,2023-04-29,FINISHED,Coritiba FBC,São Paulo FC,1,1,DRAW,empate
+2023,3,2023-04-29,FINISHED,Fortaleza EC,Fluminense FC,4,2,HOME_TEAM,vitoria
+2023,3,2023-04-29,FINISHED,RB Bragantino,Cruzeiro EC,0,3,AWAY_TEAM,derrota
+2023,3,2023-04-29,FINISHED,Santos FC,América FC,3,2,HOME_TEAM,vitoria
+2023,3,2023-04-29,FINISHED,SE Palmeiras,SC Corinthians Paulista,2,1,HOME_TEAM,vitoria
+2023,3,2023-04-30,FINISHED,CA Mineiro,CA Paranaense,2,1,HOME_TEAM,vitoria
+2023,3,2023-04-30,FINISHED,CR Flamengo,Botafogo FR,2,3,AWAY_TEAM,derrota
+2023,3,2023-04-30,FINISHED,SC Internacional,Goiás EC,1,0,HOME_TEAM,vitoria
+2023,3,2023-04-30,FINISHED,Cuiabá EC,Grêmio FBPA,1,2,AWAY_TEAM,derrota
+2023,3,2023-05-01,FINISHED,CR Vasco da Gama,EC Bahia,0,1,AWAY_TEAM,derrota
+2023,4,2023-05-06,FINISHED,Cruzeiro EC,Santos FC,2,1,HOME_TEAM,vitoria
+2023,4,2023-05-07,FINISHED,Fluminense FC,CR Vasco da Gama,1,1,DRAW,empate
+2023,4,2023-05-07,FINISHED,América FC,Cuiabá EC,1,2,AWAY_TEAM,derrota
+2023,4,2023-05-07,FINISHED,CA Paranaense,CR Flamengo,2,1,HOME_TEAM,vitoria
+2023,4,2023-05-07,FINISHED,EC Bahia,Coritiba FBC,3,1,HOME_TEAM,vitoria
+2023,4,2023-05-07,FINISHED,São Paulo FC,SC Internacional,2,0,HOME_TEAM,vitoria
+2023,4,2023-05-07,FINISHED,Grêmio FBPA,RB Bragantino,3,3,DRAW,empate
+2023,4,2023-05-07,FINISHED,Goiás EC,SE Palmeiras,0,5,AWAY_TEAM,derrota
+2023,4,2023-05-07,FINISHED,Botafogo FR,CA Mineiro,2,0,HOME_TEAM,vitoria
+2023,4,2023-05-08,FINISHED,SC Corinthians Paulista,Fortaleza EC,1,1,DRAW,empate
+2023,5,2023-05-10,FINISHED,Santos FC,EC Bahia,3,0,HOME_TEAM,vitoria
+2023,5,2023-05-10,FINISHED,RB Bragantino,América FC,2,2,DRAW,empate
+2023,5,2023-05-10,FINISHED,SC Internacional,CA Paranaense,0,2,AWAY_TEAM,derrota
+2023,5,2023-05-10,FINISHED,CR Flamengo,Goiás EC,2,0,HOME_TEAM,vitoria
+2023,5,2023-05-10,FINISHED,Cuiabá EC,CA Mineiro,0,4,AWAY_TEAM,derrota
+2023,5,2023-05-11,FINISHED,SE Palmeiras,Grêmio FBPA,4,1,HOME_TEAM,vitoria
+2023,5,2023-05-11,FINISHED,Cruzeiro EC,Fluminense FC,0,2,AWAY_TEAM,derrota
+2023,5,2023-05-11,FINISHED,Coritiba FBC,CR Vasco da Gama,1,1,DRAW,empate
+2023,5,2023-05-11,FINISHED,Botafogo FR,SC Corinthians Paulista,3,0,HOME_TEAM,vitoria
+2023,5,2023-05-11,FINISHED,Fortaleza EC,São Paulo FC,0,0,DRAW,empate
+2023,6,2023-05-13,FINISHED,EC Bahia,CR Flamengo,2,3,AWAY_TEAM,derrota
+2023,6,2023-05-13,FINISHED,Fluminense FC,Cuiabá EC,2,0,HOME_TEAM,vitoria
+2023,6,2023-05-13,FINISHED,SE Palmeiras,RB Bragantino,1,1,DRAW,empate
+2023,6,2023-05-14,FINISHED,CA Mineiro,SC Internacional,2,0,HOME_TEAM,vitoria
+2023,6,2023-05-14,FINISHED,Grêmio FBPA,Fortaleza EC,0,0,DRAW,empate
+2023,6,2023-05-14,FINISHED,CR Vasco da Gama,Santos FC,0,1,AWAY_TEAM,derrota
+2023,6,2023-05-14,FINISHED,SC Corinthians Paulista,São Paulo FC,1,1,DRAW,empate
+2023,6,2023-05-14,FINISHED,América FC,Cruzeiro EC,0,4,AWAY_TEAM,derrota
+2023,6,2023-05-14,FINISHED,CA Paranaense,Coritiba FBC,3,2,HOME_TEAM,vitoria
+2023,6,2023-05-14,FINISHED,Goiás EC,Botafogo FR,2,1,HOME_TEAM,vitoria
+2023,7,2023-05-20,FINISHED,EC Bahia,Goiás EC,1,1,DRAW,empate
+2023,7,2023-05-20,FINISHED,RB Bragantino,CA Paranaense,2,0,HOME_TEAM,vitoria
+2023,7,2023-05-20,FINISHED,América FC,Fortaleza EC,2,1,HOME_TEAM,vitoria
+2023,7,2023-05-20,FINISHED,Coritiba FBC,CA Mineiro,1,2,AWAY_TEAM,derrota
+2023,7,2023-05-20,FINISHED,Botafogo FR,Fluminense FC,1,0,HOME_TEAM,vitoria
+2023,7,2023-05-20,FINISHED,São Paulo FC,CR Vasco da Gama,4,2,HOME_TEAM,vitoria
+2023,7,2023-05-21,FINISHED,Santos FC,SE Palmeiras,0,0,DRAW,empate
+2023,7,2023-05-21,FINISHED,CR Flamengo,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2023,7,2023-05-21,FINISHED,Grêmio FBPA,SC Internacional,3,1,HOME_TEAM,vitoria
+2023,7,2023-05-22,FINISHED,Cruzeiro EC,Cuiabá EC,0,1,AWAY_TEAM,derrota
+2023,8,2023-05-27,FINISHED,Fortaleza EC,CR Vasco da Gama,2,0,HOME_TEAM,vitoria
+2023,8,2023-05-27,FINISHED,CA Paranaense,Grêmio FBPA,1,2,AWAY_TEAM,derrota
+2023,8,2023-05-27,FINISHED,Cuiabá EC,Coritiba FBC,1,1,DRAW,empate
+2023,8,2023-05-27,FINISHED,CR Flamengo,Cruzeiro EC,1,1,DRAW,empate
+2023,8,2023-05-28,FINISHED,São Paulo FC,Goiás EC,2,1,HOME_TEAM,vitoria
+2023,8,2023-05-28,FINISHED,SC Internacional,EC Bahia,2,0,HOME_TEAM,vitoria
+2023,8,2023-05-28,FINISHED,SC Corinthians Paulista,Fluminense FC,2,0,HOME_TEAM,vitoria
+2023,8,2023-05-28,FINISHED,CA Mineiro,SE Palmeiras,1,1,DRAW,empate
+2023,8,2023-05-28,FINISHED,RB Bragantino,Santos FC,2,0,HOME_TEAM,vitoria
+2023,8,2023-05-28,FINISHED,Botafogo FR,América FC,2,0,HOME_TEAM,vitoria
+2023,9,2023-06-03,FINISHED,Fortaleza EC,EC Bahia,0,0,DRAW,empate
+2023,9,2023-06-03,FINISHED,Cruzeiro EC,CA Mineiro,0,1,AWAY_TEAM,derrota
+2023,9,2023-06-03,FINISHED,América FC,SC Corinthians Paulista,2,0,HOME_TEAM,vitoria
+2023,9,2023-06-03,FINISHED,CA Paranaense,Botafogo FR,1,0,HOME_TEAM,vitoria
+2023,9,2023-06-04,FINISHED,Santos FC,SC Internacional,1,1,DRAW,empate
+2023,9,2023-06-04,FINISHED,Fluminense FC,RB Bragantino,2,1,HOME_TEAM,vitoria
+2023,9,2023-06-04,FINISHED,Grêmio FBPA,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,9,2023-06-04,FINISHED,SE Palmeiras,Coritiba FBC,3,1,HOME_TEAM,vitoria
+2023,9,2023-06-04,FINISHED,Goiás EC,Cuiabá EC,0,1,AWAY_TEAM,derrota
+2023,9,2023-06-05,FINISHED,CR Vasco da Gama,CR Flamengo,1,4,AWAY_TEAM,derrota
+2023,10,2023-06-10,FINISHED,Coritiba FBC,Santos FC,0,0,DRAW,empate
+2023,10,2023-06-10,FINISHED,EC Bahia,Cruzeiro EC,2,2,DRAW,empate
+2023,10,2023-06-10,FINISHED,CA Mineiro,RB Bragantino,1,1,DRAW,empate
+2023,10,2023-06-10,FINISHED,SC Corinthians Paulista,Cuiabá EC,1,1,DRAW,empate
+2023,10,2023-06-11,FINISHED,Botafogo FR,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2023,10,2023-06-11,FINISHED,América FC,CA Paranaense,2,2,DRAW,empate
+2023,10,2023-06-11,FINISHED,SC Internacional,CR Vasco da Gama,2,1,HOME_TEAM,vitoria
+2023,10,2023-06-11,FINISHED,São Paulo FC,SE Palmeiras,0,2,AWAY_TEAM,derrota
+2023,10,2023-06-11,FINISHED,Goiás EC,Fluminense FC,2,2,DRAW,empate
+2023,10,2023-06-11,FINISHED,CR Flamengo,Grêmio FBPA,3,0,HOME_TEAM,vitoria
+2023,11,2023-06-21,FINISHED,Cruzeiro EC,Fortaleza EC,0,1,AWAY_TEAM,derrota
+2023,11,2023-06-21,FINISHED,São Paulo FC,CA Paranaense,2,1,HOME_TEAM,vitoria
+2023,11,2023-06-21,FINISHED,Santos FC,SC Corinthians Paulista,0,2,AWAY_TEAM,derrota
+2023,11,2023-06-22,FINISHED,EC Bahia,SE Palmeiras,1,0,HOME_TEAM,vitoria
+2023,11,2023-06-22,FINISHED,Fluminense FC,CA Mineiro,1,1,DRAW,empate
+2023,11,2023-06-22,FINISHED,Grêmio FBPA,América FC,3,1,HOME_TEAM,vitoria
+2023,11,2023-06-22,FINISHED,Cuiabá EC,Botafogo FR,0,1,AWAY_TEAM,derrota
+2023,11,2023-06-22,FINISHED,Coritiba FBC,SC Internacional,0,1,AWAY_TEAM,derrota
+2023,11,2023-06-22,FINISHED,CR Vasco da Gama,Goiás EC,0,1,AWAY_TEAM,derrota
+2023,11,2023-06-23,FINISHED,RB Bragantino,CR Flamengo,4,0,HOME_TEAM,vitoria
+2023,12,2023-06-24,FINISHED,CA Paranaense,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2023,12,2023-06-24,FINISHED,Fortaleza EC,CA Mineiro,2,1,HOME_TEAM,vitoria
+2023,12,2023-06-24,FINISHED,Fluminense FC,EC Bahia,2,1,HOME_TEAM,vitoria
+2023,12,2023-06-25,FINISHED,Cruzeiro EC,São Paulo FC,1,0,HOME_TEAM,vitoria
+2023,12,2023-06-25,FINISHED,Grêmio FBPA,Coritiba FBC,5,1,HOME_TEAM,vitoria
+2023,12,2023-06-25,FINISHED,SE Palmeiras,Botafogo FR,0,1,AWAY_TEAM,derrota
+2023,12,2023-06-25,FINISHED,América FC,SC Internacional,1,2,AWAY_TEAM,derrota
+2023,12,2023-06-25,FINISHED,RB Bragantino,Goiás EC,2,0,HOME_TEAM,vitoria
+2023,12,2023-06-25,FINISHED,Santos FC,CR Flamengo,2,3,AWAY_TEAM,derrota
+2023,12,2023-06-27,FINISHED,CR Vasco da Gama,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2023,13,2023-07-01,FINISHED,São Paulo FC,Fluminense FC,1,0,HOME_TEAM,vitoria
+2023,13,2023-07-01,FINISHED,CR Flamengo,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2023,13,2023-07-01,FINISHED,EC Bahia,Grêmio FBPA,1,2,AWAY_TEAM,derrota
+2023,13,2023-07-02,FINISHED,SC Internacional,Cruzeiro EC,0,0,DRAW,empate
+2023,13,2023-07-02,FINISHED,SC Corinthians Paulista,RB Bragantino,0,1,AWAY_TEAM,derrota
+2023,13,2023-07-02,FINISHED,Botafogo FR,CR Vasco da Gama,2,0,HOME_TEAM,vitoria
+2023,13,2023-07-02,FINISHED,CA Paranaense,SE Palmeiras,2,2,DRAW,empate
+2023,13,2023-07-02,FINISHED,CA Mineiro,América FC,2,2,DRAW,empate
+2023,13,2023-07-02,FINISHED,Cuiabá EC,Santos FC,3,0,HOME_TEAM,vitoria
+2023,13,2023-07-03,FINISHED,Goiás EC,Coritiba FBC,1,2,AWAY_TEAM,derrota
+2023,14,2023-07-08,FINISHED,Cuiabá EC,EC Bahia,1,1,DRAW,empate
+2023,14,2023-07-08,FINISHED,CR Vasco da Gama,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2023,14,2023-07-08,FINISHED,CA Mineiro,SC Corinthians Paulista,0,1,AWAY_TEAM,derrota
+2023,14,2023-07-08,FINISHED,Coritiba FBC,América FC,3,1,HOME_TEAM,vitoria
+2023,14,2023-07-09,FINISHED,SE Palmeiras,CR Flamengo,1,1,DRAW,empate
+2023,14,2023-07-09,FINISHED,Santos FC,Goiás EC,4,3,HOME_TEAM,vitoria
+2023,14,2023-07-09,FINISHED,RB Bragantino,São Paulo FC,0,0,DRAW,empate
+2023,14,2023-07-09,FINISHED,Fluminense FC,SC Internacional,2,0,HOME_TEAM,vitoria
+2023,14,2023-07-09,FINISHED,Grêmio FBPA,Botafogo FR,0,2,AWAY_TEAM,derrota
+2023,14,2023-07-09,FINISHED,Fortaleza EC,CA Paranaense,1,0,HOME_TEAM,vitoria
+2023,15,2023-07-16,FINISHED,Botafogo FR,RB Bragantino,2,0,HOME_TEAM,vitoria
+2023,15,2023-07-16,FINISHED,Cruzeiro EC,Coritiba FBC,0,0,DRAW,empate
+2023,15,2023-07-16,FINISHED,Fortaleza EC,Cuiabá EC,0,1,AWAY_TEAM,derrota
+2023,15,2023-07-16,FINISHED,São Paulo FC,Santos FC,4,1,HOME_TEAM,vitoria
+2023,15,2023-07-16,FINISHED,Fluminense FC,CR Flamengo,0,0,DRAW,empate
+2023,15,2023-07-16,FINISHED,CA Paranaense,EC Bahia,2,0,HOME_TEAM,vitoria
+2023,15,2023-07-16,FINISHED,SC Internacional,SE Palmeiras,0,0,DRAW,empate
+2023,15,2023-07-17,FINISHED,Goiás EC,CA Mineiro,0,0,DRAW,empate
+2023,16,2023-07-22,FINISHED,SE Palmeiras,Fortaleza EC,3,1,HOME_TEAM,vitoria
+2023,16,2023-07-22,FINISHED,CR Flamengo,América FC,1,1,DRAW,empate
+2023,16,2023-07-22,FINISHED,EC Bahia,SC Corinthians Paulista,0,0,DRAW,empate
+2023,16,2023-07-22,FINISHED,Cuiabá EC,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,16,2023-07-23,FINISHED,Grêmio FBPA,CA Mineiro,1,0,HOME_TEAM,vitoria
+2023,16,2023-07-23,FINISHED,Cruzeiro EC,Goiás EC,0,1,AWAY_TEAM,derrota
+2023,16,2023-07-23,FINISHED,Santos FC,Botafogo FR,2,2,DRAW,empate
+2023,16,2023-07-23,FINISHED,RB Bragantino,SC Internacional,0,0,DRAW,empate
+2023,16,2023-07-23,FINISHED,CR Vasco da Gama,CA Paranaense,0,2,AWAY_TEAM,derrota
+2023,16,2023-07-24,FINISHED,Coritiba FBC,Fluminense FC,2,0,HOME_TEAM,vitoria
+2023,17,2023-07-29,FINISHED,CA Paranaense,Cruzeiro EC,3,3,DRAW,empate
+2023,17,2023-07-29,FINISHED,SC Internacional,Cuiabá EC,1,2,AWAY_TEAM,derrota
+2023,17,2023-07-29,FINISHED,Fluminense FC,Santos FC,1,0,HOME_TEAM,vitoria
+2023,17,2023-07-29,FINISHED,Fortaleza EC,RB Bragantino,0,3,AWAY_TEAM,derrota
+2023,17,2023-07-29,FINISHED,SC Corinthians Paulista,CR Vasco da Gama,3,1,HOME_TEAM,vitoria
+2023,17,2023-07-30,FINISHED,CA Mineiro,CR Flamengo,1,2,AWAY_TEAM,derrota
+2023,17,2023-07-30,FINISHED,São Paulo FC,EC Bahia,0,0,DRAW,empate
+2023,17,2023-07-30,FINISHED,América FC,SE Palmeiras,1,4,AWAY_TEAM,derrota
+2023,17,2023-07-30,FINISHED,Botafogo FR,Coritiba FBC,4,1,HOME_TEAM,vitoria
+2023,17,2023-07-30,FINISHED,Goiás EC,Grêmio FBPA,1,1,DRAW,empate
+2023,18,2023-08-05,FINISHED,Santos FC,CA Paranaense,1,1,DRAW,empate
+2023,18,2023-08-05,FINISHED,SC Internacional,SC Corinthians Paulista,2,2,DRAW,empate
+2023,18,2023-08-05,FINISHED,Goiás EC,Fortaleza EC,1,0,HOME_TEAM,vitoria
+2023,18,2023-08-06,FINISHED,Fluminense FC,SE Palmeiras,2,1,HOME_TEAM,vitoria
+2023,18,2023-08-06,FINISHED,São Paulo FC,CA Mineiro,0,2,AWAY_TEAM,derrota
+2023,18,2023-08-06,FINISHED,CR Vasco da Gama,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2023,18,2023-08-06,FINISHED,EC Bahia,América FC,3,1,HOME_TEAM,vitoria
+2023,18,2023-08-06,FINISHED,Coritiba FBC,RB Bragantino,0,1,AWAY_TEAM,derrota
+2023,18,2023-08-06,FINISHED,Cruzeiro EC,Botafogo FR,0,0,DRAW,empate
+2023,18,2023-08-06,FINISHED,Cuiabá EC,CR Flamengo,3,0,HOME_TEAM,vitoria
+2023,19,2023-08-13,FINISHED,Botafogo FR,SC Internacional,3,1,HOME_TEAM,vitoria
+2023,19,2023-08-13,FINISHED,CA Mineiro,EC Bahia,1,0,HOME_TEAM,vitoria
+2023,19,2023-08-13,FINISHED,SC Corinthians Paulista,Coritiba FBC,3,1,HOME_TEAM,vitoria
+2023,19,2023-08-13,FINISHED,Grêmio FBPA,Fluminense FC,2,1,HOME_TEAM,vitoria
+2023,19,2023-08-13,FINISHED,América FC,Goiás EC,0,1,AWAY_TEAM,derrota
+2023,19,2023-08-13,FINISHED,CR Flamengo,São Paulo FC,1,1,DRAW,empate
+2023,19,2023-08-13,FINISHED,Fortaleza EC,Santos FC,4,0,HOME_TEAM,vitoria
+2023,19,2023-08-14,FINISHED,SE Palmeiras,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2023,19,2023-08-15,FINISHED,RB Bragantino,CR Vasco da Gama,1,1,DRAW,empate
+2023,19,2023-08-15,FINISHED,CA Paranaense,Cuiabá EC,2,0,HOME_TEAM,vitoria
+2023,20,2023-08-19,FINISHED,SC Internacional,Fortaleza EC,0,1,AWAY_TEAM,derrota
+2023,20,2023-08-19,FINISHED,São Paulo FC,Botafogo FR,0,0,DRAW,empate
+2023,20,2023-08-19,FINISHED,Cuiabá EC,SE Palmeiras,0,2,AWAY_TEAM,derrota
+2023,20,2023-08-19,FINISHED,Fluminense FC,América FC,3,1,HOME_TEAM,vitoria
+2023,20,2023-08-20,FINISHED,Cruzeiro EC,SC Corinthians Paulista,1,1,DRAW,empate
+2023,20,2023-08-20,FINISHED,CR Vasco da Gama,CA Mineiro,1,0,HOME_TEAM,vitoria
+2023,20,2023-08-20,FINISHED,EC Bahia,RB Bragantino,4,0,HOME_TEAM,vitoria
+2023,20,2023-08-20,FINISHED,Coritiba FBC,CR Flamengo,2,3,AWAY_TEAM,derrota
+2023,20,2023-08-20,FINISHED,Santos FC,Grêmio FBPA,2,1,HOME_TEAM,vitoria
+2023,20,2023-08-21,FINISHED,Goiás EC,CA Paranaense,1,1,DRAW,empate
+2023,21,2023-08-26,FINISHED,CR Flamengo,SC Internacional,0,0,DRAW,empate
+2023,21,2023-08-27,FINISHED,SC Corinthians Paulista,Goiás EC,1,1,DRAW,empate
+2023,21,2023-08-27,FINISHED,RB Bragantino,Cuiabá EC,2,0,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,América FC,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,CA Mineiro,Santos FC,2,0,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,Botafogo FR,EC Bahia,3,0,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,Fortaleza EC,Coritiba FBC,3,1,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,CA Paranaense,Fluminense FC,2,2,DRAW,empate
+2023,21,2023-08-27,FINISHED,SE Palmeiras,CR Vasco da Gama,1,0,HOME_TEAM,vitoria
+2023,21,2023-08-27,FINISHED,Grêmio FBPA,Cruzeiro EC,3,0,HOME_TEAM,vitoria
+2023,22,2023-09-02,FINISHED,Goiás EC,SC Internacional,0,0,DRAW,empate
+2023,22,2023-09-02,FINISHED,CA Paranaense,CA Mineiro,1,1,DRAW,empate
+2023,22,2023-09-03,FINISHED,Botafogo FR,CR Flamengo,1,2,AWAY_TEAM,derrota
+2023,22,2023-09-03,FINISHED,Grêmio FBPA,Cuiabá EC,2,0,HOME_TEAM,vitoria
+2023,22,2023-09-03,FINISHED,Fluminense FC,Fortaleza EC,1,0,HOME_TEAM,vitoria
+2023,22,2023-09-03,FINISHED,SC Corinthians Paulista,SE Palmeiras,0,0,DRAW,empate
+2023,22,2023-09-03,FINISHED,Cruzeiro EC,RB Bragantino,0,0,DRAW,empate
+2023,22,2023-09-03,FINISHED,EC Bahia,CR Vasco da Gama,1,1,DRAW,empate
+2023,22,2023-09-03,FINISHED,América FC,Santos FC,2,0,HOME_TEAM,vitoria
+2023,23,2023-09-14,FINISHED,SC Internacional,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,23,2023-09-14,FINISHED,CR Flamengo,CA Paranaense,0,3,AWAY_TEAM,derrota
+2023,23,2023-09-14,FINISHED,Fortaleza EC,SC Corinthians Paulista,2,1,HOME_TEAM,vitoria
+2023,23,2023-09-14,FINISHED,Santos FC,Cruzeiro EC,0,3,AWAY_TEAM,derrota
+2023,23,2023-09-14,FINISHED,Coritiba FBC,EC Bahia,2,4,AWAY_TEAM,derrota
+2023,23,2023-09-15,FINISHED,RB Bragantino,Grêmio FBPA,2,0,HOME_TEAM,vitoria
+2023,23,2023-09-15,FINISHED,Cuiabá EC,América FC,2,2,DRAW,empate
+2023,23,2023-09-16,FINISHED,SE Palmeiras,Goiás EC,1,0,HOME_TEAM,vitoria
+2023,23,2023-09-16,FINISHED,CR Vasco da Gama,Fluminense FC,4,2,HOME_TEAM,vitoria
+2023,23,2023-09-17,FINISHED,CA Mineiro,Botafogo FR,1,0,HOME_TEAM,vitoria
+2023,24,2023-09-18,FINISHED,EC Bahia,Santos FC,1,2,AWAY_TEAM,derrota
+2023,15,2023-09-19,FINISHED,SC Corinthians Paulista,Grêmio FBPA,4,4,DRAW,empate
+2023,24,2023-09-20,FINISHED,América FC,RB Bragantino,0,2,AWAY_TEAM,derrota
+2023,24,2023-09-20,FINISHED,Goiás EC,CR Flamengo,0,0,DRAW,empate
+2023,24,2023-09-21,FINISHED,São Paulo FC,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2023,24,2023-09-21,FINISHED,Fluminense FC,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2023,24,2023-09-21,FINISHED,CR Vasco da Gama,Coritiba FBC,5,1,HOME_TEAM,vitoria
+2023,24,2023-09-21,FINISHED,CA Paranaense,SC Internacional,2,1,HOME_TEAM,vitoria
+2023,24,2023-09-22,FINISHED,Grêmio FBPA,SE Palmeiras,1,0,HOME_TEAM,vitoria
+2023,24,2023-09-22,FINISHED,SC Corinthians Paulista,Botafogo FR,1,0,HOME_TEAM,vitoria
+2023,24,2023-09-24,FINISHED,CA Mineiro,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2023,15,2023-09-25,FINISHED,América FC,CR Vasco da Gama,0,1,AWAY_TEAM,derrota
+2023,22,2023-09-27,FINISHED,São Paulo FC,Coritiba FBC,2,1,HOME_TEAM,vitoria
+2023,25,2023-09-30,FINISHED,Fortaleza EC,Grêmio FBPA,1,1,DRAW,empate
+2023,25,2023-09-30,FINISHED,CR Flamengo,EC Bahia,1,0,HOME_TEAM,vitoria
+2023,25,2023-09-30,FINISHED,Cuiabá EC,Fluminense FC,3,0,HOME_TEAM,vitoria
+2023,25,2023-09-30,FINISHED,São Paulo FC,SC Corinthians Paulista,2,1,HOME_TEAM,vitoria
+2023,25,2023-10-01,FINISHED,SC Internacional,CA Mineiro,0,2,AWAY_TEAM,derrota
+2023,25,2023-10-01,FINISHED,Coritiba FBC,CA Paranaense,2,0,HOME_TEAM,vitoria
+2023,25,2023-10-01,FINISHED,Cruzeiro EC,América FC,1,1,DRAW,empate
+2023,25,2023-10-01,FINISHED,Santos FC,CR Vasco da Gama,4,1,HOME_TEAM,vitoria
+2023,25,2023-10-01,FINISHED,RB Bragantino,SE Palmeiras,2,1,HOME_TEAM,vitoria
+2023,25,2023-10-02,FINISHED,Botafogo FR,Goiás EC,1,1,DRAW,empate
+2023,26,2023-10-07,FINISHED,Goiás EC,EC Bahia,4,6,AWAY_TEAM,derrota
+2023,26,2023-10-07,FINISHED,CR Vasco da Gama,São Paulo FC,0,0,DRAW,empate
+2023,26,2023-10-08,FINISHED,SC Corinthians Paulista,CR Flamengo,1,1,DRAW,empate
+2023,26,2023-10-08,FINISHED,SE Palmeiras,Santos FC,1,2,AWAY_TEAM,derrota
+2023,26,2023-10-08,FINISHED,Fluminense FC,Botafogo FR,0,2,AWAY_TEAM,derrota
+2023,26,2023-10-08,FINISHED,SC Internacional,Grêmio FBPA,3,2,HOME_TEAM,vitoria
+2023,26,2023-10-08,FINISHED,CA Mineiro,Coritiba FBC,1,2,AWAY_TEAM,derrota
+2023,26,2023-10-08,FINISHED,Fortaleza EC,América FC,3,2,HOME_TEAM,vitoria
+2023,26,2023-10-08,FINISHED,CA Paranaense,RB Bragantino,1,1,DRAW,empate
+2023,26,2023-10-15,FINISHED,Cuiabá EC,Cruzeiro EC,0,0,DRAW,empate
+2023,27,2023-10-18,FINISHED,Grêmio FBPA,CA Paranaense,1,2,AWAY_TEAM,derrota
+2023,27,2023-10-18,FINISHED,América FC,Botafogo FR,1,2,AWAY_TEAM,derrota
+2023,27,2023-10-18,FINISHED,Coritiba FBC,Cuiabá EC,0,3,AWAY_TEAM,derrota
+2023,27,2023-10-19,FINISHED,EC Bahia,SC Internacional,1,0,HOME_TEAM,vitoria
+2023,27,2023-10-19,FINISHED,Goiás EC,São Paulo FC,2,0,HOME_TEAM,vitoria
+2023,27,2023-10-19,FINISHED,CR Vasco da Gama,Fortaleza EC,1,0,HOME_TEAM,vitoria
+2023,27,2023-10-19,FINISHED,Cruzeiro EC,CR Flamengo,0,2,AWAY_TEAM,derrota
+2023,27,2023-10-19,FINISHED,SE Palmeiras,CA Mineiro,0,2,AWAY_TEAM,derrota
+2023,27,2023-10-19,FINISHED,Santos FC,RB Bragantino,1,3,AWAY_TEAM,derrota
+2023,27,2023-10-20,FINISHED,Fluminense FC,SC Corinthians Paulista,3,3,DRAW,empate
+2023,28,2023-10-21,FINISHED,São Paulo FC,Grêmio FBPA,3,0,HOME_TEAM,vitoria
+2023,28,2023-10-21,FINISHED,Cuiabá EC,Goiás EC,1,1,DRAW,empate
+2023,28,2023-10-21,FINISHED,EC Bahia,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2023,28,2023-10-22,FINISHED,Botafogo FR,CA Paranaense,1,1,DRAW,empate
+2023,28,2023-10-22,FINISHED,CR Flamengo,CR Vasco da Gama,1,0,HOME_TEAM,vitoria
+2023,28,2023-10-22,FINISHED,CA Mineiro,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2023,28,2023-10-22,FINISHED,SC Internacional,Santos FC,7,1,HOME_TEAM,vitoria
+2023,28,2023-10-22,FINISHED,RB Bragantino,Fluminense FC,1,0,HOME_TEAM,vitoria
+2023,28,2023-10-22,FINISHED,SC Corinthians Paulista,América FC,1,1,DRAW,empate
+2023,28,2023-10-22,FINISHED,Coritiba FBC,SE Palmeiras,0,2,AWAY_TEAM,derrota
+2023,29,2023-10-25,FINISHED,CA Paranaense,América FC,3,2,HOME_TEAM,vitoria
+2023,29,2023-10-25,FINISHED,RB Bragantino,CA Mineiro,1,2,AWAY_TEAM,derrota
+2023,29,2023-10-25,FINISHED,Fluminense FC,Goiás EC,5,3,HOME_TEAM,vitoria
+2023,29,2023-10-25,FINISHED,Cruzeiro EC,EC Bahia,3,0,HOME_TEAM,vitoria
+2023,29,2023-10-25,FINISHED,SE Palmeiras,São Paulo FC,5,0,HOME_TEAM,vitoria
+2023,29,2023-10-26,FINISHED,Cuiabá EC,SC Corinthians Paulista,0,1,AWAY_TEAM,derrota
+2023,29,2023-10-26,FINISHED,Grêmio FBPA,CR Flamengo,3,2,HOME_TEAM,vitoria
+2023,29,2023-10-26,FINISHED,CR Vasco da Gama,SC Internacional,1,2,AWAY_TEAM,derrota
+2023,29,2023-10-27,FINISHED,Santos FC,Coritiba FBC,2,1,HOME_TEAM,vitoria
+2023,30,2023-10-28,FINISHED,SE Palmeiras,EC Bahia,1,0,HOME_TEAM,vitoria
+2023,30,2023-10-28,FINISHED,América FC,Grêmio FBPA,3,4,AWAY_TEAM,derrota
+2023,30,2023-10-29,FINISHED,CA Mineiro,Fluminense FC,2,0,HOME_TEAM,vitoria
+2023,30,2023-10-29,FINISHED,Goiás EC,CR Vasco da Gama,1,1,DRAW,empate
+2023,30,2023-10-29,FINISHED,CA Paranaense,São Paulo FC,1,1,DRAW,empate
+2023,30,2023-10-29,FINISHED,SC Corinthians Paulista,Santos FC,1,1,DRAW,empate
+2023,30,2023-10-29,FINISHED,SC Internacional,Coritiba FBC,3,4,AWAY_TEAM,derrota
+2023,30,2023-10-29,FINISHED,Botafogo FR,Cuiabá EC,0,1,AWAY_TEAM,derrota
+2023,31,2023-10-31,FINISHED,EC Bahia,Fluminense FC,1,0,HOME_TEAM,vitoria
+2023,31,2023-11-01,FINISHED,SC Corinthians Paulista,CA Paranaense,1,0,HOME_TEAM,vitoria
+2023,31,2023-11-01,FINISHED,SC Internacional,América FC,1,1,DRAW,empate
+2023,31,2023-11-01,FINISHED,Coritiba FBC,Grêmio FBPA,1,2,AWAY_TEAM,derrota
+2023,31,2023-11-01,FINISHED,CR Flamengo,Santos FC,1,2,AWAY_TEAM,derrota
+2023,31,2023-11-02,FINISHED,CA Mineiro,Fortaleza EC,3,1,HOME_TEAM,vitoria
+2023,31,2023-11-02,FINISHED,Botafogo FR,SE Palmeiras,3,4,AWAY_TEAM,derrota
+2023,31,2023-11-02,FINISHED,Cuiabá EC,CR Vasco da Gama,0,2,AWAY_TEAM,derrota
+2023,31,2023-11-02,FINISHED,Goiás EC,RB Bragantino,0,2,AWAY_TEAM,derrota
+2023,31,2023-11-02,FINISHED,São Paulo FC,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2023,32,2023-11-04,FINISHED,Grêmio FBPA,EC Bahia,1,0,HOME_TEAM,vitoria
+2023,32,2023-11-04,FINISHED,América FC,CA Mineiro,1,1,DRAW,empate
+2023,32,2023-11-05,FINISHED,SE Palmeiras,CA Paranaense,1,0,HOME_TEAM,vitoria
+2023,32,2023-11-05,FINISHED,RB Bragantino,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2023,32,2023-11-05,FINISHED,Cruzeiro EC,SC Internacional,1,2,AWAY_TEAM,derrota
+2023,32,2023-11-05,FINISHED,Fortaleza EC,CR Flamengo,0,2,AWAY_TEAM,derrota
+2023,32,2023-11-05,FINISHED,Coritiba FBC,Goiás EC,0,1,AWAY_TEAM,derrota
+2023,32,2023-11-06,FINISHED,CR Vasco da Gama,Botafogo FR,1,0,HOME_TEAM,vitoria
+2023,32,2023-11-07,FINISHED,Santos FC,Cuiabá EC,0,0,DRAW,empate
+2023,33,2023-11-08,FINISHED,SC Internacional,Fluminense FC,0,0,DRAW,empate
+2023,33,2023-11-08,FINISHED,América FC,Coritiba FBC,0,3,AWAY_TEAM,derrota
+2023,33,2023-11-08,FINISHED,São Paulo FC,RB Bragantino,1,0,HOME_TEAM,vitoria
+2023,33,2023-11-08,FINISHED,CA Paranaense,Fortaleza EC,1,1,DRAW,empate
+2023,33,2023-11-09,FINISHED,CR Flamengo,SE Palmeiras,3,0,HOME_TEAM,vitoria
+2023,33,2023-11-09,FINISHED,SC Corinthians Paulista,CA Mineiro,1,1,DRAW,empate
+2023,33,2023-11-09,FINISHED,Goiás EC,Santos FC,0,1,AWAY_TEAM,derrota
+2023,33,2023-11-09,FINISHED,EC Bahia,Cuiabá EC,0,3,AWAY_TEAM,derrota
+2023,33,2023-11-09,FINISHED,Botafogo FR,Grêmio FBPA,3,4,AWAY_TEAM,derrota
+2023,34,2023-11-11,FINISHED,Coritiba FBC,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2023,34,2023-11-11,FINISHED,CR Flamengo,Fluminense FC,1,1,DRAW,empate
+2023,34,2023-11-12,FINISHED,SE Palmeiras,SC Internacional,3,0,HOME_TEAM,vitoria
+2023,34,2023-11-12,FINISHED,Grêmio FBPA,SC Corinthians Paulista,0,1,AWAY_TEAM,derrota
+2023,34,2023-11-12,FINISHED,RB Bragantino,Botafogo FR,2,2,DRAW,empate
+2023,34,2023-11-12,FINISHED,Cuiabá EC,Fortaleza EC,2,1,HOME_TEAM,vitoria
+2023,34,2023-11-12,FINISHED,EC Bahia,CA Paranaense,1,1,DRAW,empate
+2023,34,2023-11-12,FINISHED,CA Mineiro,Goiás EC,2,1,HOME_TEAM,vitoria
+2023,34,2023-11-12,FINISHED,Santos FC,São Paulo FC,0,0,DRAW,empate
+2023,34,2023-11-12,FINISHED,CR Vasco da Gama,América FC,2,1,HOME_TEAM,vitoria
+2023,30,2023-11-18,FINISHED,Fortaleza EC,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2023,33,2023-11-22,FINISHED,Cruzeiro EC,CR Vasco da Gama,2,2,DRAW,empate
+2023,32,2023-11-23,FINISHED,Fluminense FC,São Paulo FC,1,0,HOME_TEAM,vitoria
+2023,29,2023-11-23,FINISHED,Fortaleza EC,Botafogo FR,2,2,DRAW,empate
+2023,30,2023-11-24,FINISHED,CR Flamengo,RB Bragantino,1,0,HOME_TEAM,vitoria
+2023,35,2023-11-25,FINISHED,SC Corinthians Paulista,EC Bahia,1,5,AWAY_TEAM,derrota
+2023,35,2023-11-25,FINISHED,CA Paranaense,CR Vasco da Gama,0,0,DRAW,empate
+2023,35,2023-11-26,FINISHED,Fluminense FC,Coritiba FBC,2,1,HOME_TEAM,vitoria
+2023,35,2023-11-26,FINISHED,Botafogo FR,Santos FC,1,1,DRAW,empate
+2023,35,2023-11-26,FINISHED,CA Mineiro,Grêmio FBPA,3,0,HOME_TEAM,vitoria
+2023,35,2023-11-26,FINISHED,São Paulo FC,Cuiabá EC,0,0,DRAW,empate
+2023,35,2023-11-26,FINISHED,América FC,CR Flamengo,0,3,AWAY_TEAM,derrota
+2023,35,2023-11-26,FINISHED,Fortaleza EC,SE Palmeiras,2,2,DRAW,empate
+2023,35,2023-11-26,FINISHED,SC Internacional,RB Bragantino,1,0,HOME_TEAM,vitoria
+2023,35,2023-11-28,FINISHED,Goiás EC,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2023,36,2023-11-29,FINISHED,CR Vasco da Gama,SC Corinthians Paulista,2,4,AWAY_TEAM,derrota
+2023,36,2023-11-29,FINISHED,Santos FC,Fluminense FC,0,3,AWAY_TEAM,derrota
+2023,36,2023-11-29,FINISHED,CR Flamengo,CA Mineiro,0,3,AWAY_TEAM,derrota
+2023,36,2023-11-29,FINISHED,EC Bahia,São Paulo FC,0,1,AWAY_TEAM,derrota
+2023,36,2023-11-29,FINISHED,Cuiabá EC,SC Internacional,0,2,AWAY_TEAM,derrota
+2023,36,2023-11-30,FINISHED,Coritiba FBC,Botafogo FR,1,1,DRAW,empate
+2023,36,2023-11-30,FINISHED,SE Palmeiras,América FC,4,0,HOME_TEAM,vitoria
+2023,36,2023-11-30,FINISHED,Grêmio FBPA,Goiás EC,2,1,HOME_TEAM,vitoria
+2023,36,2023-11-30,FINISHED,Cruzeiro EC,CA Paranaense,1,1,DRAW,empate
+2023,36,2023-11-30,FINISHED,RB Bragantino,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2023,37,2023-12-02,FINISHED,SC Corinthians Paulista,SC Internacional,1,2,AWAY_TEAM,derrota
+2023,37,2023-12-03,FINISHED,CA Mineiro,São Paulo FC,2,1,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,CR Flamengo,Cuiabá EC,2,1,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,SE Palmeiras,Fluminense FC,1,0,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,Botafogo FR,Cruzeiro EC,0,0,DRAW,empate
+2023,37,2023-12-03,FINISHED,RB Bragantino,Coritiba FBC,1,0,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,Grêmio FBPA,CR Vasco da Gama,1,0,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,CA Paranaense,Santos FC,3,0,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,Fortaleza EC,Goiás EC,1,0,HOME_TEAM,vitoria
+2023,37,2023-12-03,FINISHED,América FC,EC Bahia,3,2,HOME_TEAM,vitoria
+2023,38,2023-12-06,FINISHED,Goiás EC,América FC,1,0,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,Cuiabá EC,CA Paranaense,3,0,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,EC Bahia,CA Mineiro,4,1,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,Coritiba FBC,SC Corinthians Paulista,0,2,AWAY_TEAM,derrota
+2023,38,2023-12-07,FINISHED,SC Internacional,Botafogo FR,3,1,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,Cruzeiro EC,SE Palmeiras,1,1,DRAW,empate
+2023,38,2023-12-07,FINISHED,Fluminense FC,Grêmio FBPA,2,3,AWAY_TEAM,derrota
+2023,38,2023-12-07,FINISHED,CR Vasco da Gama,RB Bragantino,2,1,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,São Paulo FC,CR Flamengo,1,0,HOME_TEAM,vitoria
+2023,38,2023-12-07,FINISHED,Santos FC,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2024,1,2024-04-13,FINISHED,SC Internacional,EC Bahia,2,1,HOME_TEAM,vitoria
+2024,1,2024-04-13,FINISHED,Criciúma EC,EC Juventude,1,1,DRAW,empate
+2024,1,2024-04-14,FINISHED,Fluminense FC,RB Bragantino,2,2,DRAW,empate
+2024,1,2024-04-14,FINISHED,São Paulo FC,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2024,1,2024-04-14,FINISHED,CR Vasco da Gama,Grêmio FBPA,2,1,HOME_TEAM,vitoria
+2024,1,2024-04-14,FINISHED,SC Corinthians Paulista,CA Mineiro,0,0,DRAW,empate
+2024,1,2024-04-14,FINISHED,CA Paranaense,Cuiabá EC,4,0,HOME_TEAM,vitoria
+2024,1,2024-04-14,FINISHED,AC Goianiense,CR Flamengo,1,2,AWAY_TEAM,derrota
+2024,1,2024-04-14,FINISHED,Cruzeiro EC,Botafogo FR,3,2,HOME_TEAM,vitoria
+2024,1,2024-04-14,FINISHED,EC Vitória,SE Palmeiras,0,1,AWAY_TEAM,derrota
+2024,2,2024-04-17,FINISHED,EC Bahia,Fluminense FC,2,1,HOME_TEAM,vitoria
+2024,2,2024-04-17,FINISHED,RB Bragantino,CR Vasco da Gama,2,1,HOME_TEAM,vitoria
+2024,2,2024-04-17,FINISHED,Grêmio FBPA,CA Paranaense,2,0,HOME_TEAM,vitoria
+2024,2,2024-04-17,FINISHED,CA Mineiro,Criciúma EC,1,1,DRAW,empate
+2024,2,2024-04-17,FINISHED,Fortaleza EC,Cruzeiro EC,1,1,DRAW,empate
+2024,2,2024-04-17,FINISHED,EC Juventude,SC Corinthians Paulista,2,0,HOME_TEAM,vitoria
+2024,2,2024-04-17,FINISHED,SE Palmeiras,SC Internacional,0,1,AWAY_TEAM,derrota
+2024,2,2024-04-18,FINISHED,CR Flamengo,São Paulo FC,2,1,HOME_TEAM,vitoria
+2024,2,2024-04-19,FINISHED,Botafogo FR,AC Goianiense,1,0,HOME_TEAM,vitoria
+2024,3,2024-04-20,FINISHED,Fluminense FC,CR Vasco da Gama,2,1,HOME_TEAM,vitoria
+2024,3,2024-04-20,FINISHED,RB Bragantino,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2024,3,2024-04-20,FINISHED,Grêmio FBPA,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2024,3,2024-04-21,FINISHED,CA Mineiro,Cruzeiro EC,3,0,HOME_TEAM,vitoria
+2024,3,2024-04-21,FINISHED,CA Paranaense,SC Internacional,1,0,HOME_TEAM,vitoria
+2024,3,2024-04-21,FINISHED,SE Palmeiras,CR Flamengo,0,0,DRAW,empate
+2024,3,2024-04-21,FINISHED,EC Vitória,EC Bahia,2,2,DRAW,empate
+2024,3,2024-04-21,FINISHED,AC Goianiense,São Paulo FC,0,3,AWAY_TEAM,derrota
+2024,3,2024-04-21,FINISHED,Botafogo FR,EC Juventude,5,1,HOME_TEAM,vitoria
+2024,4,2024-04-27,FINISHED,CR Vasco da Gama,Criciúma EC,0,4,AWAY_TEAM,derrota
+2024,4,2024-04-27,FINISHED,Cuiabá EC,CA Mineiro,0,3,AWAY_TEAM,derrota
+2024,4,2024-04-28,FINISHED,EC Bahia,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2024,4,2024-04-28,FINISHED,CR Flamengo,Botafogo FR,0,2,AWAY_TEAM,derrota
+2024,4,2024-04-28,FINISHED,SC Corinthians Paulista,Fluminense FC,3,0,HOME_TEAM,vitoria
+2024,4,2024-04-28,FINISHED,Cruzeiro EC,EC Vitória,3,1,HOME_TEAM,vitoria
+2024,4,2024-04-28,FINISHED,Fortaleza EC,RB Bragantino,1,1,DRAW,empate
+2024,4,2024-04-28,FINISHED,EC Juventude,CA Paranaense,1,1,DRAW,empate
+2024,4,2024-04-28,FINISHED,SC Internacional,AC Goianiense,1,1,DRAW,empate
+2024,4,2024-04-29,FINISHED,São Paulo FC,SE Palmeiras,0,0,DRAW,empate
+2024,5,2024-05-04,FINISHED,Fluminense FC,CA Mineiro,2,2,DRAW,empate
+2024,5,2024-05-04,FINISHED,RB Bragantino,CR Flamengo,1,1,DRAW,empate
+2024,5,2024-05-05,FINISHED,SC Corinthians Paulista,Fortaleza EC,0,0,DRAW,empate
+2024,5,2024-05-05,FINISHED,CA Paranaense,CR Vasco da Gama,1,0,HOME_TEAM,vitoria
+2024,5,2024-05-05,FINISHED,EC Vitória,São Paulo FC,1,3,AWAY_TEAM,derrota
+2024,5,2024-05-05,FINISHED,Botafogo FR,EC Bahia,1,2,AWAY_TEAM,derrota
+2024,5,2024-05-05,FINISHED,Cuiabá EC,SE Palmeiras,0,2,AWAY_TEAM,derrota
+2024,6,2024-05-11,FINISHED,CR Flamengo,SC Corinthians Paulista,2,0,HOME_TEAM,vitoria
+2024,6,2024-05-12,FINISHED,AC Goianiense,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2024,6,2024-05-12,FINISHED,Fortaleza EC,Botafogo FR,1,1,DRAW,empate
+2024,6,2024-05-12,FINISHED,SE Palmeiras,CA Paranaense,0,2,AWAY_TEAM,derrota
+2024,6,2024-05-12,FINISHED,EC Bahia,RB Bragantino,1,0,HOME_TEAM,vitoria
+2024,6,2024-05-12,FINISHED,CR Vasco da Gama,EC Vitória,2,1,HOME_TEAM,vitoria
+2024,6,2024-05-13,FINISHED,São Paulo FC,Fluminense FC,2,1,HOME_TEAM,vitoria
+2024,7,2024-06-01,FINISHED,Grêmio FBPA,RB Bragantino,0,2,AWAY_TEAM,derrota
+2024,7,2024-06-01,FINISHED,EC Vitória,AC Goianiense,0,2,AWAY_TEAM,derrota
+2024,7,2024-06-01,FINISHED,Cuiabá EC,SC Internacional,0,1,AWAY_TEAM,derrota
+2024,7,2024-06-01,FINISHED,Fluminense FC,EC Juventude,1,1,DRAW,empate
+2024,7,2024-06-02,FINISHED,SC Corinthians Paulista,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,7,2024-06-02,FINISHED,CA Mineiro,EC Bahia,1,1,DRAW,empate
+2024,7,2024-06-02,FINISHED,Criciúma EC,SE Palmeiras,1,2,AWAY_TEAM,derrota
+2024,7,2024-06-02,FINISHED,CR Vasco da Gama,CR Flamengo,1,6,AWAY_TEAM,derrota
+2024,7,2024-06-02,FINISHED,Fortaleza EC,CA Paranaense,1,0,HOME_TEAM,vitoria
+2024,7,2024-06-02,FINISHED,São Paulo FC,Cruzeiro EC,2,0,HOME_TEAM,vitoria
+2024,5,2024-06-05,FINISHED,EC Juventude,AC Goianiense,1,0,HOME_TEAM,vitoria
+2024,2,2024-06-05,FINISHED,Cuiabá EC,EC Vitória,0,0,DRAW,empate
+2024,6,2024-06-09,FINISHED,Criciúma EC,Cuiabá EC,2,5,AWAY_TEAM,derrota
+2024,8,2024-06-11,FINISHED,AC Goianiense,SC Corinthians Paulista,2,2,DRAW,empate
+2024,8,2024-06-11,FINISHED,EC Juventude,EC Vitória,1,1,DRAW,empate
+2024,8,2024-06-11,FINISHED,Botafogo FR,Fluminense FC,1,0,HOME_TEAM,vitoria
+2024,8,2024-06-12,FINISHED,RB Bragantino,CA Mineiro,1,2,AWAY_TEAM,derrota
+2024,8,2024-06-13,FINISHED,Cruzeiro EC,Cuiabá EC,2,1,HOME_TEAM,vitoria
+2024,8,2024-06-13,FINISHED,CR Flamengo,Grêmio FBPA,2,1,HOME_TEAM,vitoria
+2024,8,2024-06-13,FINISHED,SC Internacional,São Paulo FC,0,0,DRAW,empate
+2024,8,2024-06-13,FINISHED,CA Paranaense,Criciúma EC,3,1,HOME_TEAM,vitoria
+2024,8,2024-06-14,FINISHED,EC Bahia,Fortaleza EC,1,0,HOME_TEAM,vitoria
+2024,8,2024-06-14,FINISHED,SE Palmeiras,CR Vasco da Gama,2,0,HOME_TEAM,vitoria
+2024,9,2024-06-15,FINISHED,RB Bragantino,EC Juventude,2,1,HOME_TEAM,vitoria
+2024,9,2024-06-16,FINISHED,Fluminense FC,AC Goianiense,1,2,AWAY_TEAM,derrota
+2024,9,2024-06-16,FINISHED,CA Paranaense,CR Flamengo,1,1,DRAW,empate
+2024,9,2024-06-16,FINISHED,SC Corinthians Paulista,São Paulo FC,2,2,DRAW,empate
+2024,9,2024-06-16,FINISHED,EC Vitória,SC Internacional,2,1,HOME_TEAM,vitoria
+2024,9,2024-06-16,FINISHED,Criciúma EC,EC Bahia,2,2,DRAW,empate
+2024,9,2024-06-16,FINISHED,Cuiabá EC,Fortaleza EC,5,0,HOME_TEAM,vitoria
+2024,9,2024-06-16,FINISHED,Grêmio FBPA,Botafogo FR,1,2,AWAY_TEAM,derrota
+2024,9,2024-06-16,FINISHED,CR Vasco da Gama,Cruzeiro EC,0,0,DRAW,empate
+2024,9,2024-06-17,FINISHED,CA Mineiro,SE Palmeiras,0,4,AWAY_TEAM,derrota
+2024,10,2024-06-19,FINISHED,AC Goianiense,Criciúma EC,1,2,AWAY_TEAM,derrota
+2024,10,2024-06-19,FINISHED,Botafogo FR,CA Paranaense,1,1,DRAW,empate
+2024,10,2024-06-19,FINISHED,Fortaleza EC,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2024,10,2024-06-19,FINISHED,EC Juventude,CR Vasco da Gama,2,0,HOME_TEAM,vitoria
+2024,10,2024-06-19,FINISHED,São Paulo FC,Cuiabá EC,0,1,AWAY_TEAM,derrota
+2024,10,2024-06-20,FINISHED,Cruzeiro EC,Fluminense FC,2,0,HOME_TEAM,vitoria
+2024,10,2024-06-20,FINISHED,SC Internacional,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2024,10,2024-06-20,FINISHED,EC Vitória,CA Mineiro,4,2,HOME_TEAM,vitoria
+2024,10,2024-06-20,FINISHED,CR Flamengo,EC Bahia,2,1,HOME_TEAM,vitoria
+2024,10,2024-06-21,FINISHED,SE Palmeiras,RB Bragantino,2,1,HOME_TEAM,vitoria
+2024,11,2024-06-22,FINISHED,Criciúma EC,Botafogo FR,2,1,HOME_TEAM,vitoria
+2024,11,2024-06-22,FINISHED,Grêmio FBPA,SC Internacional,0,1,AWAY_TEAM,derrota
+2024,11,2024-06-22,FINISHED,Cuiabá EC,AC Goianiense,0,0,DRAW,empate
+2024,11,2024-06-23,FINISHED,CR Vasco da Gama,São Paulo FC,4,1,HOME_TEAM,vitoria
+2024,11,2024-06-23,FINISHED,CA Paranaense,SC Corinthians Paulista,1,1,DRAW,empate
+2024,11,2024-06-23,FINISHED,EC Bahia,Cruzeiro EC,4,1,HOME_TEAM,vitoria
+2024,11,2024-06-23,FINISHED,Fluminense FC,CR Flamengo,0,1,AWAY_TEAM,derrota
+2024,11,2024-06-23,FINISHED,CA Mineiro,Fortaleza EC,1,1,DRAW,empate
+2024,11,2024-06-23,FINISHED,RB Bragantino,EC Vitória,2,1,HOME_TEAM,vitoria
+2024,11,2024-06-23,FINISHED,SE Palmeiras,EC Juventude,3,1,HOME_TEAM,vitoria
+2024,12,2024-06-26,FINISHED,Botafogo FR,RB Bragantino,2,1,HOME_TEAM,vitoria
+2024,12,2024-06-26,FINISHED,Cruzeiro EC,CA Paranaense,2,0,HOME_TEAM,vitoria
+2024,12,2024-06-26,FINISHED,AC Goianiense,Grêmio FBPA,1,1,DRAW,empate
+2024,12,2024-06-26,FINISHED,SC Corinthians Paulista,Cuiabá EC,1,1,DRAW,empate
+2024,12,2024-06-26,FINISHED,EC Juventude,CR Flamengo,2,1,HOME_TEAM,vitoria
+2024,12,2024-06-27,FINISHED,EC Bahia,CR Vasco da Gama,2,1,HOME_TEAM,vitoria
+2024,12,2024-06-27,FINISHED,Fortaleza EC,SE Palmeiras,3,0,HOME_TEAM,vitoria
+2024,12,2024-06-27,FINISHED,SC Internacional,CA Mineiro,1,2,AWAY_TEAM,derrota
+2024,12,2024-06-27,FINISHED,Fluminense FC,EC Vitória,0,1,AWAY_TEAM,derrota
+2024,12,2024-06-27,FINISHED,São Paulo FC,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,13,2024-06-29,FINISHED,Cuiabá EC,RB Bragantino,1,1,DRAW,empate
+2024,13,2024-06-29,FINISHED,CR Vasco da Gama,Botafogo FR,1,1,DRAW,empate
+2024,13,2024-06-30,FINISHED,CA Mineiro,AC Goianiense,1,1,DRAW,empate
+2024,13,2024-06-30,FINISHED,Fortaleza EC,EC Juventude,2,1,HOME_TEAM,vitoria
+2024,13,2024-06-30,FINISHED,Grêmio FBPA,Fluminense FC,1,0,HOME_TEAM,vitoria
+2024,13,2024-06-30,FINISHED,São Paulo FC,EC Bahia,3,1,HOME_TEAM,vitoria
+2024,13,2024-06-30,FINISHED,Criciúma EC,SC Internacional,1,1,DRAW,empate
+2024,13,2024-06-30,FINISHED,CR Flamengo,Cruzeiro EC,2,1,HOME_TEAM,vitoria
+2024,13,2024-06-30,FINISHED,EC Vitória,CA Paranaense,0,1,AWAY_TEAM,derrota
+2024,13,2024-07-01,FINISHED,SE Palmeiras,SC Corinthians Paulista,2,0,HOME_TEAM,vitoria
+2024,14,2024-07-03,FINISHED,Cuiabá EC,Botafogo FR,1,2,AWAY_TEAM,derrota
+2024,14,2024-07-03,FINISHED,Criciúma EC,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2024,14,2024-07-03,FINISHED,CR Vasco da Gama,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2024,14,2024-07-04,FINISHED,CA Paranaense,São Paulo FC,1,2,AWAY_TEAM,derrota
+2024,14,2024-07-04,FINISHED,CA Mineiro,CR Flamengo,2,4,AWAY_TEAM,derrota
+2024,14,2024-07-04,FINISHED,RB Bragantino,AC Goianiense,3,1,HOME_TEAM,vitoria
+2024,14,2024-07-04,FINISHED,EC Bahia,EC Juventude,2,0,HOME_TEAM,vitoria
+2024,14,2024-07-04,FINISHED,Grêmio FBPA,SE Palmeiras,2,2,DRAW,empate
+2024,14,2024-07-04,FINISHED,SC Corinthians Paulista,EC Vitória,3,2,HOME_TEAM,vitoria
+2024,14,2024-07-04,FINISHED,Fluminense FC,SC Internacional,1,1,DRAW,empate
+2024,15,2024-07-06,FINISHED,CR Flamengo,Cuiabá EC,1,1,DRAW,empate
+2024,15,2024-07-06,FINISHED,São Paulo FC,RB Bragantino,2,0,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,Cruzeiro EC,SC Corinthians Paulista,3,0,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,Fortaleza EC,Fluminense FC,1,0,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,EC Juventude,Grêmio FBPA,3,0,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,SC Internacional,CR Vasco da Gama,1,2,AWAY_TEAM,derrota
+2024,15,2024-07-07,FINISHED,AC Goianiense,CA Paranaense,1,2,AWAY_TEAM,derrota
+2024,15,2024-07-07,FINISHED,SE Palmeiras,EC Bahia,2,0,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,EC Vitória,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,15,2024-07-07,FINISHED,Botafogo FR,CA Mineiro,3,0,HOME_TEAM,vitoria
+2024,16,2024-07-10,FINISHED,Grêmio FBPA,Cruzeiro EC,0,2,AWAY_TEAM,derrota
+2024,16,2024-07-10,FINISHED,CA Paranaense,EC Bahia,1,3,AWAY_TEAM,derrota
+2024,16,2024-07-10,FINISHED,CR Vasco da Gama,SC Corinthians Paulista,2,0,HOME_TEAM,vitoria
+2024,16,2024-07-11,FINISHED,SE Palmeiras,AC Goianiense,3,1,HOME_TEAM,vitoria
+2024,16,2024-07-11,FINISHED,Criciúma EC,Fluminense FC,1,1,DRAW,empate
+2024,16,2024-07-11,FINISHED,CR Flamengo,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2024,16,2024-07-12,FINISHED,CA Mineiro,São Paulo FC,2,1,HOME_TEAM,vitoria
+2024,16,2024-07-12,FINISHED,EC Vitória,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,17,2024-07-13,FINISHED,EC Bahia,Cuiabá EC,1,2,AWAY_TEAM,derrota
+2024,17,2024-07-13,FINISHED,Cruzeiro EC,RB Bragantino,2,1,HOME_TEAM,vitoria
+2024,17,2024-07-16,FINISHED,EC Juventude,CA Mineiro,1,1,DRAW,empate
+2024,17,2024-07-17,FINISHED,SC Corinthians Paulista,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,17,2024-07-17,FINISHED,AC Goianiense,CR Vasco da Gama,0,1,AWAY_TEAM,derrota
+2024,17,2024-07-17,FINISHED,São Paulo FC,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2024,17,2024-07-18,FINISHED,Botafogo FR,SE Palmeiras,1,0,HOME_TEAM,vitoria
+2024,17,2024-07-18,FINISHED,Fortaleza EC,EC Vitória,3,1,HOME_TEAM,vitoria
+2024,18,2024-07-20,FINISHED,CR Flamengo,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,18,2024-07-20,FINISHED,Botafogo FR,SC Internacional,1,0,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,SE Palmeiras,Cruzeiro EC,2,0,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,Grêmio FBPA,EC Vitória,2,0,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,CA Mineiro,CR Vasco da Gama,2,0,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,EC Bahia,SC Corinthians Paulista,0,1,AWAY_TEAM,derrota
+2024,18,2024-07-21,FINISHED,RB Bragantino,CA Paranaense,1,0,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,Fortaleza EC,AC Goianiense,3,1,HOME_TEAM,vitoria
+2024,18,2024-07-21,FINISHED,EC Juventude,São Paulo FC,0,0,DRAW,empate
+2024,18,2024-07-21,FINISHED,Cuiabá EC,Fluminense FC,0,1,AWAY_TEAM,derrota
+2024,19,2024-07-24,FINISHED,Cruzeiro EC,EC Juventude,2,0,HOME_TEAM,vitoria
+2024,3,2024-07-24,FINISHED,Criciúma EC,Fortaleza EC,1,1,DRAW,empate
+2024,19,2024-07-24,FINISHED,São Paulo FC,Botafogo FR,2,2,DRAW,empate
+2024,19,2024-07-24,FINISHED,EC Vitória,CR Flamengo,1,2,AWAY_TEAM,derrota
+2024,19,2024-07-25,FINISHED,AC Goianiense,EC Bahia,1,1,DRAW,empate
+2024,19,2024-07-25,FINISHED,Fluminense FC,SE Palmeiras,1,0,HOME_TEAM,vitoria
+2024,19,2024-07-25,FINISHED,SC Corinthians Paulista,Grêmio FBPA,2,2,DRAW,empate
+2024,20,2024-07-27,FINISHED,EC Juventude,Criciúma EC,1,2,AWAY_TEAM,derrota
+2024,20,2024-07-27,FINISHED,SE Palmeiras,EC Vitória,0,2,AWAY_TEAM,derrota
+2024,20,2024-07-27,FINISHED,EC Bahia,SC Internacional,1,1,DRAW,empate
+2024,20,2024-07-28,FINISHED,Botafogo FR,Cruzeiro EC,0,3,AWAY_TEAM,derrota
+2024,20,2024-07-28,FINISHED,Fortaleza EC,São Paulo FC,1,0,HOME_TEAM,vitoria
+2024,20,2024-07-28,FINISHED,RB Bragantino,Fluminense FC,0,1,AWAY_TEAM,derrota
+2024,20,2024-07-28,FINISHED,CR Flamengo,AC Goianiense,2,0,HOME_TEAM,vitoria
+2024,20,2024-07-28,FINISHED,CA Mineiro,SC Corinthians Paulista,2,1,HOME_TEAM,vitoria
+2024,20,2024-07-28,FINISHED,Cuiabá EC,CA Paranaense,1,2,AWAY_TEAM,derrota
+2024,20,2024-07-28,FINISHED,Grêmio FBPA,CR Vasco da Gama,1,0,HOME_TEAM,vitoria
+2024,21,2024-08-03,FINISHED,EC Vitória,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2024,21,2024-08-03,FINISHED,CR Vasco da Gama,RB Bragantino,2,2,DRAW,empate
+2024,21,2024-08-03,FINISHED,AC Goianiense,Botafogo FR,1,4,AWAY_TEAM,derrota
+2024,21,2024-08-03,FINISHED,Criciúma EC,CA Mineiro,2,1,HOME_TEAM,vitoria
+2024,21,2024-08-04,FINISHED,São Paulo FC,CR Flamengo,1,0,HOME_TEAM,vitoria
+2024,21,2024-08-04,FINISHED,CA Paranaense,Grêmio FBPA,0,2,AWAY_TEAM,derrota
+2024,21,2024-08-04,FINISHED,SC Corinthians Paulista,EC Juventude,1,1,DRAW,empate
+2024,21,2024-08-04,FINISHED,Fluminense FC,EC Bahia,1,0,HOME_TEAM,vitoria
+2024,21,2024-08-04,FINISHED,SC Internacional,SE Palmeiras,1,1,DRAW,empate
+2024,21,2024-08-06,FINISHED,Cruzeiro EC,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2024,22,2024-08-10,FINISHED,Fortaleza EC,Criciúma EC,1,0,HOME_TEAM,vitoria
+2024,22,2024-08-10,FINISHED,Cuiabá EC,Grêmio FBPA,1,3,AWAY_TEAM,derrota
+2024,22,2024-08-11,FINISHED,SC Corinthians Paulista,RB Bragantino,1,1,DRAW,empate
+2024,22,2024-08-11,FINISHED,Cruzeiro EC,CA Mineiro,0,0,DRAW,empate
+2024,22,2024-08-11,FINISHED,CR Vasco da Gama,Fluminense FC,2,0,HOME_TEAM,vitoria
+2024,22,2024-08-11,FINISHED,EC Juventude,Botafogo FR,3,2,HOME_TEAM,vitoria
+2024,22,2024-08-11,FINISHED,EC Bahia,EC Vitória,2,0,HOME_TEAM,vitoria
+2024,22,2024-08-11,FINISHED,CR Flamengo,SE Palmeiras,1,1,DRAW,empate
+2024,22,2024-08-11,FINISHED,São Paulo FC,AC Goianiense,1,0,HOME_TEAM,vitoria
+2024,22,2024-08-11,FINISHED,SC Internacional,CA Paranaense,2,2,DRAW,empate
+2024,6,2024-08-14,FINISHED,SC Internacional,EC Juventude,2,1,HOME_TEAM,vitoria
+2024,23,2024-08-17,FINISHED,CA Mineiro,Cuiabá EC,1,1,DRAW,empate
+2024,23,2024-08-17,FINISHED,Grêmio FBPA,EC Bahia,0,2,AWAY_TEAM,derrota
+2024,23,2024-08-17,FINISHED,RB Bragantino,Fortaleza EC,1,2,AWAY_TEAM,derrota
+2024,23,2024-08-18,FINISHED,Fluminense FC,SC Corinthians Paulista,0,0,DRAW,empate
+2024,23,2024-08-18,FINISHED,AC Goianiense,SC Internacional,1,0,HOME_TEAM,vitoria
+2024,23,2024-08-18,FINISHED,Criciúma EC,CR Vasco da Gama,2,2,DRAW,empate
+2024,23,2024-08-18,FINISHED,SE Palmeiras,São Paulo FC,2,1,HOME_TEAM,vitoria
+2024,23,2024-08-18,FINISHED,CA Paranaense,EC Juventude,1,2,AWAY_TEAM,derrota
+2024,23,2024-08-18,FINISHED,Botafogo FR,CR Flamengo,4,1,HOME_TEAM,vitoria
+2024,23,2024-08-19,FINISHED,EC Vitória,Cruzeiro EC,2,2,DRAW,empate
+2024,24,2024-08-24,FINISHED,AC Goianiense,EC Juventude,2,1,HOME_TEAM,vitoria
+2024,24,2024-08-24,FINISHED,SE Palmeiras,Cuiabá EC,5,0,HOME_TEAM,vitoria
+2024,24,2024-08-25,FINISHED,CA Mineiro,Fluminense FC,0,2,AWAY_TEAM,derrota
+2024,24,2024-08-25,FINISHED,EC Bahia,Botafogo FR,0,0,DRAW,empate
+2024,24,2024-08-25,FINISHED,Criciúma EC,Grêmio FBPA,0,1,AWAY_TEAM,derrota
+2024,24,2024-08-25,FINISHED,Fortaleza EC,SC Corinthians Paulista,1,0,HOME_TEAM,vitoria
+2024,24,2024-08-25,FINISHED,São Paulo FC,EC Vitória,2,1,HOME_TEAM,vitoria
+2024,24,2024-08-25,FINISHED,SC Internacional,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2024,24,2024-08-25,FINISHED,CR Flamengo,RB Bragantino,2,1,HOME_TEAM,vitoria
+2024,24,2024-08-27,FINISHED,CR Vasco da Gama,CA Paranaense,2,1,HOME_TEAM,vitoria
+2024,19,2024-08-28,FINISHED,Criciúma EC,RB Bragantino,1,0,HOME_TEAM,vitoria
+2024,5,2024-08-28,FINISHED,Cruzeiro EC,SC Internacional,0,0,DRAW,empate
+2024,25,2024-08-31,FINISHED,Cuiabá EC,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,Botafogo FR,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,Cruzeiro EC,AC Goianiense,3,1,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,Grêmio FBPA,CA Mineiro,2,3,AWAY_TEAM,derrota
+2024,25,2024-09-01,FINISHED,SC Corinthians Paulista,CR Flamengo,2,1,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,CA Paranaense,SE Palmeiras,0,2,AWAY_TEAM,derrota
+2024,25,2024-09-01,FINISHED,RB Bragantino,EC Bahia,2,1,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,Fluminense FC,São Paulo FC,2,0,HOME_TEAM,vitoria
+2024,25,2024-09-01,FINISHED,EC Juventude,SC Internacional,1,3,AWAY_TEAM,derrota
+2024,25,2024-09-01,FINISHED,EC Vitória,CR Vasco da Gama,0,1,AWAY_TEAM,derrota
+2024,16,2024-09-05,FINISHED,Cuiabá EC,EC Juventude,0,0,DRAW,empate
+2024,19,2024-09-11,FINISHED,SC Internacional,Fortaleza EC,2,1,HOME_TEAM,vitoria
+2024,26,2024-09-14,FINISHED,AC Goianiense,EC Vitória,0,2,AWAY_TEAM,derrota
+2024,26,2024-09-14,FINISHED,CA Paranaense,Fortaleza EC,1,1,DRAW,empate
+2024,26,2024-09-15,FINISHED,Botafogo FR,SC Corinthians Paulista,2,1,HOME_TEAM,vitoria
+2024,26,2024-09-15,FINISHED,RB Bragantino,Grêmio FBPA,2,2,DRAW,empate
+2024,26,2024-09-15,FINISHED,EC Juventude,Fluminense FC,2,1,HOME_TEAM,vitoria
+2024,26,2024-09-15,FINISHED,SE Palmeiras,Criciúma EC,5,0,HOME_TEAM,vitoria
+2024,26,2024-09-15,FINISHED,EC Bahia,CA Mineiro,3,0,HOME_TEAM,vitoria
+2024,26,2024-09-15,FINISHED,Cruzeiro EC,São Paulo FC,0,1,AWAY_TEAM,derrota
+2024,26,2024-09-15,FINISHED,CR Flamengo,CR Vasco da Gama,1,1,DRAW,empate
+2024,26,2024-09-16,FINISHED,SC Internacional,Cuiabá EC,3,0,HOME_TEAM,vitoria
+2024,27,2024-09-21,FINISHED,SC Corinthians Paulista,AC Goianiense,3,0,HOME_TEAM,vitoria
+2024,27,2024-09-21,FINISHED,EC Vitória,EC Juventude,1,0,HOME_TEAM,vitoria
+2024,27,2024-09-21,FINISHED,Fluminense FC,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,27,2024-09-22,FINISHED,Fortaleza EC,EC Bahia,4,1,HOME_TEAM,vitoria
+2024,27,2024-09-22,FINISHED,CA Mineiro,RB Bragantino,3,0,HOME_TEAM,vitoria
+2024,27,2024-09-22,FINISHED,CR Vasco da Gama,SE Palmeiras,0,1,AWAY_TEAM,derrota
+2024,27,2024-09-22,FINISHED,Cuiabá EC,Cruzeiro EC,0,0,DRAW,empate
+2024,27,2024-09-22,FINISHED,Grêmio FBPA,CR Flamengo,3,2,HOME_TEAM,vitoria
+2024,27,2024-09-22,FINISHED,São Paulo FC,SC Internacional,1,3,AWAY_TEAM,derrota
+2024,27,2024-09-22,FINISHED,Criciúma EC,CA Paranaense,0,0,DRAW,empate
+2024,16,2024-09-25,FINISHED,RB Bragantino,SC Internacional,2,2,DRAW,empate
+2024,5,2024-09-25,FINISHED,Grêmio FBPA,Criciúma EC,1,2,AWAY_TEAM,derrota
+2024,28,2024-09-28,FINISHED,SE Palmeiras,CA Mineiro,2,1,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,Botafogo FR,Grêmio FBPA,0,0,DRAW,empate
+2024,28,2024-09-29,FINISHED,EC Juventude,RB Bragantino,1,1,DRAW,empate
+2024,28,2024-09-29,FINISHED,AC Goianiense,Fluminense FC,1,0,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,Fortaleza EC,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,São Paulo FC,SC Corinthians Paulista,3,1,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,EC Bahia,Criciúma EC,1,0,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,Cruzeiro EC,CR Vasco da Gama,1,1,DRAW,empate
+2024,28,2024-09-29,FINISHED,SC Internacional,EC Vitória,3,1,HOME_TEAM,vitoria
+2024,28,2024-09-29,FINISHED,CR Flamengo,CA Paranaense,1,0,HOME_TEAM,vitoria
+2024,29,2024-10-03,FINISHED,Criciúma EC,AC Goianiense,2,0,HOME_TEAM,vitoria
+2024,29,2024-10-04,FINISHED,Fluminense FC,Cruzeiro EC,1,0,HOME_TEAM,vitoria
+2024,29,2024-10-05,FINISHED,Grêmio FBPA,Fortaleza EC,3,1,HOME_TEAM,vitoria
+2024,29,2024-10-05,FINISHED,CA Paranaense,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,29,2024-10-05,FINISHED,CA Mineiro,EC Vitória,2,2,DRAW,empate
+2024,29,2024-10-05,FINISHED,RB Bragantino,SE Palmeiras,0,0,DRAW,empate
+2024,29,2024-10-05,FINISHED,EC Bahia,CR Flamengo,0,2,AWAY_TEAM,derrota
+2024,29,2024-10-05,FINISHED,SC Corinthians Paulista,SC Internacional,2,2,DRAW,empate
+2024,29,2024-10-05,FINISHED,Cuiabá EC,São Paulo FC,2,0,HOME_TEAM,vitoria
+2024,29,2024-10-06,FINISHED,CR Vasco da Gama,EC Juventude,1,1,DRAW,empate
+2024,6,2024-10-09,FINISHED,CA Mineiro,Grêmio FBPA,2,1,HOME_TEAM,vitoria
+2024,30,2024-10-17,FINISHED,Fortaleza EC,CA Mineiro,1,1,DRAW,empate
+2024,30,2024-10-17,FINISHED,São Paulo FC,CR Vasco da Gama,3,0,HOME_TEAM,vitoria
+2024,30,2024-10-17,FINISHED,SC Corinthians Paulista,CA Paranaense,5,2,HOME_TEAM,vitoria
+2024,30,2024-10-17,FINISHED,CR Flamengo,Fluminense FC,0,2,AWAY_TEAM,derrota
+2024,30,2024-10-18,FINISHED,AC Goianiense,Cuiabá EC,0,0,DRAW,empate
+2024,30,2024-10-18,FINISHED,Botafogo FR,Criciúma EC,1,1,DRAW,empate
+2024,30,2024-10-19,FINISHED,Cruzeiro EC,EC Bahia,1,1,DRAW,empate
+2024,30,2024-10-19,FINISHED,SC Internacional,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2024,30,2024-10-19,FINISHED,EC Vitória,RB Bragantino,1,0,HOME_TEAM,vitoria
+2024,30,2024-10-20,FINISHED,EC Juventude,SE Palmeiras,3,5,AWAY_TEAM,derrota
+2024,17,2024-10-22,FINISHED,Fluminense FC,CA Paranaense,1,0,HOME_TEAM,vitoria
+2024,19,2024-10-24,FINISHED,CR Vasco da Gama,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2024,31,2024-10-26,FINISHED,CR Flamengo,EC Juventude,4,2,HOME_TEAM,vitoria
+2024,31,2024-10-26,FINISHED,Grêmio FBPA,AC Goianiense,3,1,HOME_TEAM,vitoria
+2024,31,2024-10-26,FINISHED,SE Palmeiras,Fortaleza EC,2,2,DRAW,empate
+2024,31,2024-10-26,FINISHED,EC Vitória,Fluminense FC,2,1,HOME_TEAM,vitoria
+2024,31,2024-10-26,FINISHED,CA Paranaense,Cruzeiro EC,3,0,HOME_TEAM,vitoria
+2024,31,2024-10-26,FINISHED,CA Mineiro,SC Internacional,1,3,AWAY_TEAM,derrota
+2024,31,2024-10-26,FINISHED,RB Bragantino,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,31,2024-10-27,FINISHED,Criciúma EC,São Paulo FC,1,1,DRAW,empate
+2024,31,2024-10-28,FINISHED,Cuiabá EC,SC Corinthians Paulista,0,1,AWAY_TEAM,derrota
+2024,31,2024-10-29,FINISHED,CR Vasco da Gama,EC Bahia,3,2,HOME_TEAM,vitoria
+2024,17,2024-10-30,FINISHED,SC Internacional,CR Flamengo,1,1,DRAW,empate
+2024,32,2024-11-02,FINISHED,Fluminense FC,Grêmio FBPA,2,2,DRAW,empate
+2024,32,2024-11-02,FINISHED,RB Bragantino,Cuiabá EC,0,0,DRAW,empate
+2024,32,2024-11-02,FINISHED,CA Paranaense,EC Vitória,1,2,AWAY_TEAM,derrota
+2024,32,2024-11-02,FINISHED,EC Juventude,Fortaleza EC,0,3,AWAY_TEAM,derrota
+2024,32,2024-11-04,FINISHED,SC Corinthians Paulista,SE Palmeiras,2,0,HOME_TEAM,vitoria
+2024,32,2024-11-06,FINISHED,EC Bahia,São Paulo FC,0,3,AWAY_TEAM,derrota
+2024,32,2024-11-06,FINISHED,Botafogo FR,CR Vasco da Gama,3,0,HOME_TEAM,vitoria
+2024,32,2024-11-06,FINISHED,SC Internacional,Criciúma EC,2,0,HOME_TEAM,vitoria
+2024,32,2024-11-07,FINISHED,AC Goianiense,CA Mineiro,1,0,HOME_TEAM,vitoria
+2024,32,2024-11-07,FINISHED,Cruzeiro EC,CR Flamengo,0,1,AWAY_TEAM,derrota
+2024,33,2024-11-08,FINISHED,SC Internacional,Fluminense FC,2,0,HOME_TEAM,vitoria
+2024,33,2024-11-09,FINISHED,SE Palmeiras,Grêmio FBPA,1,0,HOME_TEAM,vitoria
+2024,33,2024-11-09,FINISHED,EC Vitória,SC Corinthians Paulista,1,2,AWAY_TEAM,derrota
+2024,33,2024-11-09,FINISHED,Botafogo FR,Cuiabá EC,0,0,DRAW,empate
+2024,33,2024-11-09,FINISHED,AC Goianiense,RB Bragantino,0,0,DRAW,empate
+2024,33,2024-11-09,FINISHED,Cruzeiro EC,Criciúma EC,2,1,HOME_TEAM,vitoria
+2024,33,2024-11-09,FINISHED,Fortaleza EC,CR Vasco da Gama,3,0,HOME_TEAM,vitoria
+2024,33,2024-11-09,FINISHED,EC Juventude,EC Bahia,2,1,HOME_TEAM,vitoria
+2024,33,2024-11-10,FINISHED,São Paulo FC,CA Paranaense,2,1,HOME_TEAM,vitoria
+2024,33,2024-11-13,FINISHED,CR Flamengo,CA Mineiro,0,0,DRAW,empate
+2024,19,2024-11-16,FINISHED,CA Paranaense,CA Mineiro,1,0,HOME_TEAM,vitoria
+2024,34,2024-11-20,FINISHED,SC Corinthians Paulista,Cruzeiro EC,2,1,HOME_TEAM,vitoria
+2024,34,2024-11-20,FINISHED,CA Paranaense,AC Goianiense,2,0,HOME_TEAM,vitoria
+2024,34,2024-11-20,FINISHED,RB Bragantino,São Paulo FC,1,1,DRAW,empate
+2024,34,2024-11-20,FINISHED,Criciúma EC,EC Vitória,0,1,AWAY_TEAM,derrota
+2024,34,2024-11-20,FINISHED,EC Bahia,SE Palmeiras,1,2,AWAY_TEAM,derrota
+2024,34,2024-11-20,FINISHED,Cuiabá EC,CR Flamengo,1,2,AWAY_TEAM,derrota
+2024,34,2024-11-20,FINISHED,Grêmio FBPA,EC Juventude,2,2,DRAW,empate
+2024,34,2024-11-21,FINISHED,CA Mineiro,Botafogo FR,0,0,DRAW,empate
+2024,34,2024-11-21,FINISHED,CR Vasco da Gama,SC Internacional,0,1,AWAY_TEAM,derrota
+2024,34,2024-11-23,FINISHED,Fluminense FC,Fortaleza EC,2,2,DRAW,empate
+2024,35,2024-11-23,FINISHED,AC Goianiense,SE Palmeiras,0,1,AWAY_TEAM,derrota
+2024,35,2024-11-23,FINISHED,Botafogo FR,EC Vitória,1,1,DRAW,empate
+2024,35,2024-11-23,FINISHED,EC Juventude,Cuiabá EC,1,1,DRAW,empate
+2024,35,2024-11-24,FINISHED,São Paulo FC,CA Mineiro,2,2,DRAW,empate
+2024,35,2024-11-24,FINISHED,EC Bahia,CA Paranaense,1,1,DRAW,empate
+2024,35,2024-11-24,FINISHED,SC Corinthians Paulista,CR Vasco da Gama,3,1,HOME_TEAM,vitoria
+2024,35,2024-11-24,FINISHED,SC Internacional,RB Bragantino,4,1,HOME_TEAM,vitoria
+2024,35,2024-11-26,FINISHED,Fluminense FC,Criciúma EC,0,0,DRAW,empate
+2024,35,2024-11-26,FINISHED,Fortaleza EC,CR Flamengo,0,0,DRAW,empate
+2024,36,2024-11-27,FINISHED,CA Mineiro,EC Juventude,2,3,AWAY_TEAM,derrota
+2024,36,2024-11-27,FINISHED,SE Palmeiras,Botafogo FR,1,3,AWAY_TEAM,derrota
+2024,35,2024-11-28,FINISHED,Cruzeiro EC,Grêmio FBPA,1,1,DRAW,empate
+2024,36,2024-11-30,FINISHED,Criciúma EC,SC Corinthians Paulista,2,4,AWAY_TEAM,derrota
+2024,36,2024-11-30,FINISHED,Cuiabá EC,EC Bahia,1,2,AWAY_TEAM,derrota
+2024,36,2024-12-01,FINISHED,CR Vasco da Gama,AC Goianiense,2,2,DRAW,empate
+2024,36,2024-12-01,FINISHED,CR Flamengo,SC Internacional,3,2,HOME_TEAM,vitoria
+2024,36,2024-12-01,FINISHED,Grêmio FBPA,São Paulo FC,2,1,HOME_TEAM,vitoria
+2024,36,2024-12-01,FINISHED,CA Paranaense,Fluminense FC,1,1,DRAW,empate
+2024,36,2024-12-01,FINISHED,RB Bragantino,Cruzeiro EC,1,1,DRAW,empate
+2024,36,2024-12-01,FINISHED,EC Vitória,Fortaleza EC,2,0,HOME_TEAM,vitoria
+2024,37,2024-12-03,FINISHED,SC Corinthians Paulista,EC Bahia,3,0,HOME_TEAM,vitoria
+2024,37,2024-12-04,FINISHED,CR Vasco da Gama,CA Mineiro,2,0,HOME_TEAM,vitoria
+2024,37,2024-12-04,FINISHED,Criciúma EC,CR Flamengo,0,3,AWAY_TEAM,derrota
+2024,37,2024-12-04,FINISHED,São Paulo FC,EC Juventude,1,2,AWAY_TEAM,derrota
+2024,37,2024-12-04,FINISHED,EC Vitória,Grêmio FBPA,1,1,DRAW,empate
+2024,37,2024-12-05,FINISHED,AC Goianiense,Fortaleza EC,3,1,HOME_TEAM,vitoria
+2024,37,2024-12-05,FINISHED,Cruzeiro EC,SE Palmeiras,1,2,AWAY_TEAM,derrota
+2024,37,2024-12-05,FINISHED,SC Internacional,Botafogo FR,0,1,AWAY_TEAM,derrota
+2024,37,2024-12-05,FINISHED,CA Paranaense,RB Bragantino,1,2,AWAY_TEAM,derrota
+2024,37,2024-12-05,FINISHED,Fluminense FC,Cuiabá EC,1,0,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,CA Mineiro,CA Paranaense,1,0,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,EC Bahia,AC Goianiense,2,0,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,Botafogo FR,São Paulo FC,2,1,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,RB Bragantino,Criciúma EC,5,1,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,Cuiabá EC,CR Vasco da Gama,1,2,AWAY_TEAM,derrota
+2024,38,2024-12-08,FINISHED,CR Flamengo,EC Vitória,2,2,DRAW,empate
+2024,38,2024-12-08,FINISHED,Fortaleza EC,SC Internacional,3,0,HOME_TEAM,vitoria
+2024,38,2024-12-08,FINISHED,Grêmio FBPA,SC Corinthians Paulista,0,3,AWAY_TEAM,derrota
+2024,38,2024-12-08,FINISHED,EC Juventude,Cruzeiro EC,0,1,AWAY_TEAM,derrota
+2024,38,2024-12-08,FINISHED,SE Palmeiras,Fluminense FC,0,1,AWAY_TEAM,derrota
